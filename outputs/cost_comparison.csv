@@ -1,0 +1,5 @@
+option,cost_per_kwh,multiple_of_band_a,note
+Grid - Band A tariff,209.5,1.0,"NERC cost-reflective tariff, 20+ hours/day feeder"
+"Grid - 2018 MTF tariff (above 50 kWh, KEDCO)",22.5,0.11,North-West tariff cited in the 2018 MTF report
+Petrol generator (1 kVA),1274.99,6.09,"fuel + maintenance + capital, reference utilisation"
+Diesel generator (10 kVA),1649.17,7.87,"fuel + maintenance + capital, reference utilisation"

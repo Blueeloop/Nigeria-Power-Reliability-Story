@@ -1,0 +1,5 @@
+profile,generator,load_kw,outage_hours_per_month,monthly_kwh,annual_kwh,variable_cost_per_kwh,levelized_cost_per_kwh,monthly_variable_cost_ngn,annual_variable_cost_ngn,annual_levelized_cost_ngn,annual_grid_cost_ngn,annual_backup_premium_ngn,multiple_of_grid
+Household - lighting and phones,Petrol generator (1 kVA),0.15,40.0,6.0,72.0,917.84,1751.18,5507.0,66085.0,126085.0,15084.0,111001.0,8.36
+"Household - lights, fan, TV",Petrol generator (1 kVA),0.35,40.0,14.0,168.0,917.84,1274.99,12850.0,154198.0,214198.0,35196.0,179002.0,6.09
+Household - full essentials,Petrol generator (1 kVA),0.6,40.0,24.0,288.0,917.84,1126.18,22028.0,264339.0,324339.0,60336.0,264003.0,5.38
+Small firm or shop,Diesel generator (10 kVA),3.0,40.0,120.0,1440.0,1258.55,1649.17,151026.0,1812310.0,2374810.0,301680.0,2073130.0,7.87

@@ -1,0 +1,24 @@
+{
+  "grid_tariff_band_a_ngn_per_kwh": 209.5,
+  "petrol_price_ngn_per_l": 1596.25,
+  "diesel_price_ngn_per_l": 3277.47,
+  "outage_hours_per_month_assumed": 40.0,
+  "outage_source": "ESMAP Nigeria MTF 2018, North-West grid-connected households",
+  "petrol_levelized_ngn_per_kwh": 1274.99,
+  "petrol_variable_ngn_per_kwh": 917.84,
+  "petrol_multiple_of_band_a": 6.09,
+  "diesel_levelized_ngn_per_kwh": 1649.17,
+  "diesel_variable_ngn_per_kwh": 1258.55,
+  "diesel_multiple_of_band_a": 7.87,
+  "household_reference_profile": "Household - lights, fan, TV",
+  "household_monthly_kwh": 14.0,
+  "household_annual_premium_ngn": 179002.0,
+  "firm_reference_profile": "Small firm or shop",
+  "firm_monthly_kwh": 120.0,
+  "firm_annual_premium_ngn": 2073130.0,
+  "notes": [
+    "Fuel prices are NBS May 2026 national averages; generator efficiency and capex are scenario assumptions.",
+    "The outage duration (40 h/month) is a North-West MTF benchmark applied illustratively to household and firm loading.",
+    "Levelised cost depends heavily on utilisation: low-use backup equipment carries high capital cost per kWh."
+  ]
+}

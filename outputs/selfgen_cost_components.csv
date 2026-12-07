@@ -1,0 +1,3 @@
+technology,label,fuel,fuel_price_ngn_per_l,sfc_l_per_kwh,fuel_cost_per_kwh,maintenance_cost_per_kwh,capital_cost_per_kwh,levelized_cost_per_kwh,variable_cost_per_kwh,reference_load_kw,reference_annual_kwh,capex_ngn,life_years
+petrol_1kva,Petrol generator (1 kVA),petrol,1596.25,0.5,798.12,119.72,357.14,1274.99,917.84,0.35,168.0,300000,5
+diesel_10kva,Diesel generator (10 kVA),diesel,3277.47,0.32,1048.79,209.76,390.62,1649.17,1258.55,3.0,1440.0,4500000,8

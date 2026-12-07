@@ -1,0 +1,17 @@
+metric,overall,urban,rural,unit,source
+survey_households,3668,,,households,ESMAP MTF Nigeria diagnostic report (World Bank 2020) - survey implementation
+frequent_unpredictable_outages,0.94,,,share of grid-connected households,Report figure 9
+average_outage_duration_hours_per_month,40,,,hours per month,Report electricity reliability section
+supply_under_8h_per_day,0.25,,,share of households,Report availability section
+backup_lighting_candles,,0.602,0.854,share of grid-connected households,Report figure 29
+backup_lighting_generator,,0.163,,share of grid-connected households,Report figure 29
+backup_spending_share_of_budget,0.08,0.045,0.133,share of monthly household spending,Report figure 31
+spend_over_5pct_on_electricity,0.182,,,share of grid-connected households,Report figure 30
+offgrid_primary_share,0.021,,,share of households,Report figure 1
+generator_primary_share,0.016,,,share of households,Report figure 1
+solar_primary_share,0.003,,,share of households,Report figure 1
+main_backup_generator_urban,0.104,,,share of urban households,Report figure 32
+main_backup_solar_urban,0.022,,,share of urban households,Report figure 32
+grid_tariff_2018_first_50kwh,4,,,NGN per kWh,Report footnote 13
+grid_tariff_2018_above_50_kedco,22.5,,,NGN per kWh,Report footnote 13
+grid_tariff_2018_above_50_kaduna,26.4,,,NGN per kWh,Report footnote 13
