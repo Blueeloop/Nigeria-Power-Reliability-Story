@@ -1,7 +1,7 @@
 # Memo — Nigeria's Power Reliability Story
 
 **To:** Programme / policy decision-maker  
-**From:** Data analytics (30 Days of Data, Day 13)  
+  
 **Question:** How reliable is electricity across Nigerian states, and what does self-generation cost households and firms?
 
 ## Bottom line
